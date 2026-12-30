@@ -130,6 +130,16 @@ skills/technische-alternative/
 
 ## Installation
 
+Über den Katalog [dbuchber/skills](https://github.com/dbuchber/skills), in Claude Code:
+
+```
+/plugin marketplace add dbuchber/skills
+/plugin install technische-alternative@dbuchber-skills
+/plugin install ta-planning@dbuchber-skills
+```
+
+Oder direkt aus diesem Repo als Symlink:
+
 ```bash
 git clone https://github.com/dbuchber/ta-skills.git
 ln -s "$PWD/ta-skills/skills/ta-planning"            ~/.claude/skills/ta-planning
